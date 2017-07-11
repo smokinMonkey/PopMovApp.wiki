@@ -6,6 +6,7 @@ This is the first project assigned by Udacity.  With this project we learned to 
     * different layout for different screen size 
     * different layout for different orientation
     * color pallet and styles and spacing
+    * Grid View implementation
 * API
     * used data binding API from Jake Wharton called Butter Knife
     * used image loader called Picasso from SquareUp
