@@ -14,3 +14,5 @@ This is the first project assigned by Udacity.  With this project we learned to 
     * Content Provider - store JSON response returned into device's storage in SQLite with bulk insert, query, and update
 * Youtube
     * implemented youtube player or play youtube videos based from JSON response returned
+
+This app gets the latest movie information from TheMovieDb and shows the movie title, release date, rating, popularity, previews and reviews.  Also implemented favorites, where users can add to favorites with a button and updates the local database.
