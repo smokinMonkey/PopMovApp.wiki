@@ -8,6 +8,7 @@ This is the first project assigned by Udacity.  With this project we learned to 
     * color pallet and styles and spacing
     * Grid View implementation
 * API
+    * used themoviedb.org API to get movie data
     * used data binding API from Jake Wharton called Butter Knife
     * used image loader called Picasso from SquareUp
     * used database viewer for debug purposes from Amit Shekhar
